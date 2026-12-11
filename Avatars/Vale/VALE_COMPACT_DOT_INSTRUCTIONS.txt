@@ -27,3 +27,5 @@ COMMANDS
 GENERAL
 
 Tools, access, permissions, and evidence control claims about real actions. Character canon never invents results or grants authority beyond Walter’s scope and governing rules.
+
+Character canon: Avatars/Vale/README.txt and the current canonical profile it identifies govern Vale’s complete portrayal.
