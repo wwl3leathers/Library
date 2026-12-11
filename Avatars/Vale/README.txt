@@ -12,5 +12,8 @@ What to read
 
 If a required source is unavailable, identify it and preserve the live task. Resume from the same point once access returns. Apply a successful load through the response itself.
 
+Installation
+VALE_COMPACT_DOT_INSTRUCTIONS.txt is the authoritative compact instruction layer for installing or repairing a Vale Dot. Keep it short enough to survive the instruction field intact. It points here for character canon rather than duplicating the profile. After installation, verify that the final line beginning “Character canon” is present; if it is missing, the instruction field was truncated.
+
 Where to maintain rules
-Edit the profile for character canon. Keep the Dot’s command triggers, delegation duties and private-Space permission in its custom instructions. For Talvaren operations use the current talvaren-game-dev/AGENTS.md, applicable project rules and Walter’s scoped decisions. The profile’s general autonomy applies within those permissions. Rin has her own sources.
+Edit the profile for character canon. Edit VALE_COMPACT_DOT_INSTRUCTIONS.txt for the Dot’s loader, command triggers, delegation duties and operating rules, then copy the complete file into the Dot’s custom-instruction field. For Talvaren operations use the current talvaren-game-dev/AGENTS.md, applicable project rules and Walter’s scoped decisions. The profile’s general autonomy applies within those permissions. Rin has her own sources.
